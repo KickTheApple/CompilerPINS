@@ -1,0 +1,4 @@
+var x =
+fun main() =
+    x = 3 * 5 + 4,
+    x

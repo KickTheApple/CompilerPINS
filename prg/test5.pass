@@ -1,0 +1,15 @@
+fun putstr(straddr)
+
+var x = 0
+fun rec(i) =
+    if
+        x < 10
+    then
+        x = x + 1,
+        rec(i+1)
+    end,
+    0
+
+fun main() =
+    rec(0),
+    x

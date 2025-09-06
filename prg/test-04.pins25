@@ -1,0 +1,27 @@
+var x = 0
+
+fun main() =
+    let
+        var arr = 16 * 0
+        fun x1() =
+            x = 0,
+            while
+                x < 16
+            do
+                (^arr+4*x)^ = x,
+                putint((^arr+4*x)),
+                x = x + 1
+            end,
+            0
+
+    in
+        x1()
+    end
+
+fun exit(exitcode)
+fun getint()
+fun putint(intvalue)
+fun getstr(straddr)
+fun putstr(straddr)
+fun new(size)
+fun del(addr)

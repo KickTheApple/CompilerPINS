@@ -1,0 +1,9 @@
+fun putint(val)
+fun putstr(val)
+
+var a = 0 * 3, 0 * 10
+
+fun main() =
+    putint(a),
+    putstr("\n\00"),
+    0

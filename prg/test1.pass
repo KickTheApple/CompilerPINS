@@ -1,0 +1,39 @@
+fun putint(val)
+fun putstr(val)
+
+fun main() =
+    let
+        var a = 10
+
+        fun print_a() =
+            putstr("a = \00"),
+            putint(a),
+            putstr("\n\00"),
+            0
+
+        fun nested_once(x) =
+            putstr("main > nested_once\n\00"),
+            a = x,
+            x
+
+        fun nested_twice(x) =
+            putstr("main > nested_twice\n\00"),
+            let
+                fun nn() =
+                    putstr("main > nested_once > nn\n\00"),
+                    a = x,
+                    x
+            in
+                nn(),
+                x
+            end
+    in
+        print_a(),
+        nested_once(20),
+        print_a(),
+        nested_twice(30),
+        print_a(),
+        nested_once(20),
+        print_a(),
+        0
+    end
